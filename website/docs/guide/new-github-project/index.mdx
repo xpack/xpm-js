@@ -353,31 +353,30 @@ $ cat package.json
 {
   "name": "@<scope>/<project-name>",
   "version": "0.1.0",
-  "description": "A source/binary xPack with <your-description-here>",
-  "main": "",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/<user-id>/<project-name>-xpack.git"
-  },
-  "bugs": {
-    "url": "https://github.com/<user-id>/<project-name>-xpack/issues"
-  },
-  "homepage": "https://github.com/<user-id>/<project-name>-xpack",
+  "description": "A source code library / binary package with <your-description-here>",
   "keywords": [
     "xpack"
   ],
+  "license": "MIT",
   "author": {
     "name": "<author-name>",
     "email": "<author-email>",
     "url": "<author-url>"
   },
-  "license": "MIT",
-  "config": {},
+  "main": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<user-id>/<project-name>-xpack.git"
+  },
+  "homepage": "https://github.com/<user-id>/<project-name>-xpack",
+  "bugs": {
+    "url": "https://github.com/<user-id>/<project-name>-xpack/issues"
+  },
   "dependencies": {},
   "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "xpack": {}
 }
 ```
@@ -466,6 +465,29 @@ With VS Code, Fork or Git:
 - stage the `package.json`
 - commit with the following message: **package.json: v0.1.0**
 
+### Add a CHANGELOG[-XPACK].md file
+
+A possible content:
+
+```md
+# Change & release log
+
+Releases in reverse chronological order.
+
+Please check
+[GitHub](https://github.com/micro-os-plus/micro-test-plus-xpack/issues/)
+and close existing issues and pull requests.
+
+## 2022-01-03
+
+- v2.0.5
+```
+
+With VS Code, Fork or Git:
+
+- stage the `CHANGELOG.md` files
+- commit with the following message: **CHANGELOG: preliminary content**
+
 ### Edit the `README.md` file with actual content
 
 With the editor of your choice:
@@ -490,28 +512,6 @@ With VS Code, Fork or Git:
 - stage the `README*.md` files
 - commit with the following message: **README: preliminary content**
 
-### Add a CHANGELOG[-XPACK].md file
-
-A possible content:
-
-```md
-# Change & release log
-
-Releases in reverse chronological order.
-
-Please check
-[GitHub](https://github.com/micro-os-plus/micro-test-plus-xpack/issues/)
-and close existing issues and pull requests.
-
-## 2022-01-03
-
-- v2.0.5
-```
-
-With VS Code, Fork or Git:
-
-- stage the `CHANGELOG.md` files
-- commit with the following message: **CHANGELOG: preliminary content**
 
 ### Add .github/workflows/*
 

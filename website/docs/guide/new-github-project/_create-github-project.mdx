@@ -19,7 +19,7 @@ With a browser, at GitHub, select your account or organisation.
   an xpm package, it is recommended to suffix the project name with `-xpack`.
 
   :::
-  - enter **Description** (like _A source library package with ..._ or _A binary package with ..._; without a trailing full stop)
+  - enter **Description** (like _A source code library package with ..._ or _A binary package with ..._; without a trailing full stop)
   - select **Public**
   - enable **Initialize this repository with a README**
   - select **Add .gitignore: Node**
@@ -29,14 +29,16 @@ With a browser, at GitHub, select your account or organisation.
 - select the **Settings** tab
   - in the **Features** section
     - disable **Wikis**
+    - enable **Issues**
     - enable **Sponsorship** (if needed)
-    - disable **Projects**
     - enable **Discussions**
+    - disable **Projects**
+    - enable **Pull requests**
   - quit the **Settings** tab (there is no Save)
 
 ### Clone the repository to a local folder
 
-With the GitHub web interface:
+With the **GitHub web** interface:
 
 - open the project
 - select the **Code** tab
@@ -105,9 +107,9 @@ With VS Code, Fork or Git:
 
 <ul>
 <li>select the `master` branch</li>
-<li>create a new `xpack` branch</li>
-<li>switch to it</li>
+<li><b>create</b> a new `xpack` branch</li>
+<li><b>switch to</b> the `xpack` branch</li>
 {props.doReconstruct === "true" ? (<li>rename <code>LICENSE</code> to <code>LICENSE-XPACK</code>.</li>) : (<></>)}
 {props.doReconstruct === "true" ? (<li>rename <code>README.md</code> to <code>README-XPACK.md</code>.</li>) : (<></>)}
-<li>push the `xpack` branch</li>
+<li><b>push</b> the `xpack` branch</li>
 </ul>
