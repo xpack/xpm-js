@@ -465,6 +465,19 @@ With VS Code, Fork or Git:
 - stage the `package.json`
 - commit with the following message: **package.json: v0.1.0**
 
+### Add a .npmrc
+
+Recent **npm** versions are stricter about executing scripts from git
+dependencies.
+
+To prevent errors when installing older packages, add a `.npmrc` file
+with the following content:
+
+```txt
+allow-git=root
+ignore-scripts=false
+```
+
 ### Add a CHANGELOG[-XPACK].md file
 
 A possible content:
